@@ -1,52 +1,57 @@
-# Blazor Server DataGrid - GridEdit using EditForm
-
-A practical sample demonstrating complete CRUD operations using Blazor components. This project showcases how to build a [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) with inline editing capabilities, leveraging the power of Blazor's `EditForm` component paired with Syncfusion's rich component library.
+# Blazor Server DataGrid CRUD Editing with EditForm Navigation
 
 ## Overview
 
-This sample application provides a real-world example of building data-driven web applications with Blazor Server. It features a responsive order management interface where users can view, add, edit, and delete records through an intuitive datagrid and form-based UI.
+This sample demonstrates how to perform CRUD operations in a Syncfusion [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) by integrating Blazor `EditForm` components into the editing workflow. Instead of editing records directly inside the Grid, records are edited through a dedicated page that is reached through navigation, providing an experience similar to MVC scaffolding patterns. The sample shows how a Blazor Server application can combine DataGrid data presentation with form-based editing to separate record management from the main Grid view.
 
 ## Key Features
 
-- **DataGrid Display**: Browse orders with sortable columns and pagination
-- **Add Records**: Create new orders with dedicated form interface
-- **Edit Records**: Double-click grid rows to edit existing orders  
-- **Delete Records**: Remove records with confirmation dialog
-- **Form Validation**: Built-in validation using Blazor's `EditForm` and data annotations
-- **Rich Components**: Leverages Syncfusion components (TextBox, DatePicker, NumericTextBox, DropDownList)
+- Uses the Syncfusion Blazor DataGrid to display and manage records.
+- Demonstrates Create, Read, Update, and Delete (CRUD) operations within a Blazor Server application.
+- Uses Blazor `EditForm` components for record editing instead of inline Grid editing.
+- Demonstrates navigation-based editing where a Grid action redirects users to a dedicated edit page.
+- Shows how Grid-displayed records can be updated through a separate form workflow and reflected back in the DataGrid.
+- Provides a reference implementation for applications that require page-based editing experiences rather than modal dialogs or inline editors.
 
-## Getting Started
+## Prerequisites
 
-### Prerequisites
+* Visual Studio 2022 or Visual Studio Code
 
-- [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
-- [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or later
-- [Visual Studio Code](https://code.visualstudio.com/)
+## How to Run the Project
 
-### Clone the repository
+**Visual Studio 2022**
 
-```bash
-git clone https://github.com/SyncfusionExamples/Blazor-Server-Grid-Edit-Form.git
-cd Blazor-Server-Grid-Edit-Form
-```
+1. Checkout this repository to a location on your local machine.
+2. Open `GridEditFormSample.sln` using Visual Studio 2022.
+3. Restore the NuGet packages by rebuilding the solution.
+4. Build the application to ensure all dependencies are resolved successfully.
+5. Run the project.
+6. Navigate to the page that hosts the Syncfusion DataGrid sample.
+7. Use the available CRUD actions and edit a record through the dedicated EditForm page to review the navigation-based editing workflow.
 
-### Run with Visual Studio
+**Visual Studio Code**
 
-1. Open the solution file using Visual Studio 2022 or later.
-2. Restore the NuGet packages by rebuilding the solution.
-3. Build the project to ensure there are no compilation errors.
-4. Run the project.
-
-### Run with .NET CLI
+1. Open the repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Navigate to the project directory.
 
 ```bash
-# Restore dependencies
 dotnet restore
-
-# Run the project
 dotnet run
 ```
 
-### References
+## Project Structure
 
-- [Blazor EditForm Blog Post](https://www.syncfusion.com/blogs/post/spice-up-your-blazor-editform-with-syncfusion-blazor-components)
+- `Pages/` — contains the Razor pages that host the Syncfusion DataGrid and the EditForm-based editing experience.
+- `Data/` — contains the sample data model and data access logic used by the Grid and EditForm workflow.
+- `Shared/` — contains shared layout and application components consumed by the sample pages.
+
+## Support and Feedback
+
+- For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
+- To report an issue specific to this sample, open a GitHub issue in this repository.
+- For official documentation related to DataGrid editing, see https://help.syncfusion.com/grid-sdk/blazor/data-grid/editing
+
+## License
+
+This is a Syncfusion sample project provided to demonstrate product usage. Review the [Syncfusion license terms](https://www.syncfusion.com/sales/pricing?category=ui-components) before using Syncfusion components in your own applications.
