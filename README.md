@@ -29,14 +29,19 @@ This sample demonstrates how to perform CRUD operations in a Syncfusion [Blazor 
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `GridEditFormSample.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd Blazor-Server-Grid-Edit-Form
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
