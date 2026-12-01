@@ -47,11 +47,6 @@ dotnet run
 
 Open the URL displayed in the terminal after the application starts.
 
-## Project structure
-
-- `Pages/` — contains the Razor pages that host the Syncfusion DataGrid and the EditForm-based editing experience.
-- `Data/` — contains the sample data model and data access logic used by the Grid and EditForm workflow.
-
 ## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
